@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# API keys
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Created when the MCP examples run
+tasks.txt
+rag_chroma_db/
