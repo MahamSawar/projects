@@ -125,7 +125,7 @@ with st.sidebar:
         6: ("Hangman6.png", "Too late... Game over!")
     }
     image_file, caption = images.get(st.session_state.wrong_count, images[6])
-    st.image(f"/usercode/data/{image_file}", caption=caption)
+        st.image(f"{os.path.dirname(os.path.abspath(__file__))}/images/{image_file}", caption=caption)
   
   with st.container(border=True):
     display_hangman()

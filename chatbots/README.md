@@ -38,13 +38,11 @@ If the API says the model isn't available, change `model` in `llama3/app.py` to 
 
 ## Hangman with DeepSeek-R1
 
-**Two changes are needed before this app will run:**
-
-1. **Model:** Groq [shut down](https://console.groq.com/docs/deprecations) `deepseek-r1-distill-llama-70b` in October 2025. Change `model` in `deepseek/app.py` to a current one, such as `openai/gpt-oss-120b`.
-2. **Images:** the drawings (`Hangman0.png` to `Hangman6.png`) aren't in this repo. Add your own and update the `/usercode/data/` path in `display_hangman()`.
+**Note:** this app was built with `deepseek-r1-distill-llama-70b`, which Groq [shut down](https://console.groq.com/docs/deprecations) in October 2025. To play it now, change `model` in `deepseek/app.py` to a current one, such as `openai/gpt-oss-120b`..
 
 ```bash
-streamlit run deepseek/app.py
+cd deepseek
+streamlit run app.py
 ```
 
 How to play:
